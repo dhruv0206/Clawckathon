@@ -1,0 +1,12 @@
+{
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "shadcn"
+  ],
+  "permissions": {
+    "allow": [
+      "Bash(cmd.exe /c 'dir /AL D:\\\\Projects\\\\Clawckathon\\\\frontend\\\\node_modules\\\\pg')",
+      "Bash(cmd.exe /c 'fsutil reparsepoint query D:\\\\Projects\\\\Clawckathon\\\\frontend\\\\node_modules\\\\pg')"
+    ]
+  }
+}
